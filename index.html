@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tribuno</title>
+  <style>
+    :root { color-scheme: light dark; --fundo: #f6f7f9; --texto: #1c2430; --suave: #5b6675; --marca: #1f3a5f; --cartao: #fff; --borda: #dfe3e8; }
+    @media (prefers-color-scheme: dark) { :root { --fundo: #11161d; --texto: #e6e9ee; --suave: #9aa4b2; --marca: #8fb3e6; --cartao: #19202a; --borda: #2a3340; } }
+    body { margin: 0; background: var(--fundo); color: var(--texto); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 42rem; margin: 0 auto; padding: 3rem 1rem; }
+    h1 { color: var(--marca); margin: 0 0 .25rem; font-size: 2rem; }
+    .sub { color: var(--suave); margin: 0 0 2rem; }
+    section { background: var(--cartao); border: 1px solid var(--borda); border-radius: .75rem; padding: 1.25rem 1.5rem; margin-bottom: 1rem; }
+    h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+    a { color: var(--marca); }
+    footer { color: var(--suave); font-size: .875rem; margin-top: 2rem; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Tribuno</h1>
+  <p class="sub">Sistema interno de gestão de um escritório de advocacia.</p>
+
+  <section>
+    <h2>O que é</h2>
+    <p>O Tribuno é um programa de uso exclusivo do próprio escritório, instalado no computador do escritório. Ele organiza clientes,
+      casos, prazos, audiências, atendimentos e tarefas. Não é vendido nem oferecido ao público.</p>
+  </section>
+
+  <section>
+    <h2>Integração com o Google Agenda</h2>
+    <p>Quando o escritório autoriza, o Tribuno cria na conta Google do próprio escritório uma agenda separada, chamada “Tribuno”, e
+      envia para ela os compromissos cadastrados no sistema (prazos, audiências, atendimentos e tarefas com data). O envio é de mão
+      única: o Tribuno não lê as outras agendas da conta nem traz nada do Google para o sistema.</p>
+  </section>
+
+  <footer>
+    <a href="privacidade.html">Política de privacidade</a>
+  </footer>
+</main>
+</body>
+</html>
